@@ -6,16 +6,26 @@
 netstat -anp|grep 6006
 //grep ssh就不要用n了，因为n展示的是数字
 netstat -ap|grep ssh
+
+查看所有监听中的 TCP/UDP 端口及对应进程：netstat -tulnp（-t TCP、-u UDP、-l 监听中、-n 不解析主机/服务名为数字、-p 显示 PID 和进程名）
 ```
 
 ## 用法
 netstat用来展示网络连接情况
 
 `netstat` 默认不展示LISTEN相关  
+
+`netstat -t` TCP  
+`netstat -u` UDP  
+
 `netstat -l` 只展示LISTENT相关  
 `netstat -a` 显示所有(包括LISTENT和非LISTEN的) = `netstat` + `netstat -l`  
-`netstat -p` 显示程序名称和进程(PID/Process)  
+
 `netstat -n` 不显示别名，而是直接显示数字  
+`netstat -p` 显示程序名称和进程(PID/Process)  
+
+
+
 
 
 ## 实例
